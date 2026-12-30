@@ -1,48 +1,61 @@
 "use client";
 
 import React from "react";
-import { Shield, MapPin, Home, Music, Mic, Layers, Flame } from "lucide-react";
+import { BedDouble, Car, Flame, Home, MapPin, Mic, Utensils, Waves, Wifi, type LucideIcon } from "lucide-react";
 
 interface Amenity {
-  icon: React.ComponentType<any>;
+  icon: LucideIcon;
   title: string;
   description: string;
 }
 
 const amenities: Amenity[] = [
   {
-    icon: Home,
-    title: "Fully A/C Party Hall",
-    description: "A sleek indoor event space that comfortably hosts 20 to 40 guests, keeping everyone cool and comfortable."
+    icon: BedDouble,
+    title: "Four Bedrooms, Four Bathrooms",
+    description: "Every bedroom is air-conditioned with its own attached bathroom. The three downstairs bedrooms are included for all groups. The upstairs suite is included for 10 or more guests, or on request for an extra charge."
   },
   {
-    icon: Music,
-    title: "DJ Setup & Disco Lights",
-    description: "Premium sound facilities and immersive party lighting to turn your celebration into a private club experience."
+    icon: Home,
+    title: "A/C Event Hall",
+    description: "An air-conditioned hall upstairs for up to 30 people, with a TV, sofa, dining table and podium. Included for groups of 10 or more, or on request for an extra charge."
   },
   {
     icon: Mic,
-    title: "Premium Karaoke System",
-    description: "A high-quality audio setup perfect for late-night singing, family jamming sessions, and sangeet nights."
+    title: "Karaoke & Music",
+    description: "Karaoke with two wireless microphones and a large Bluetooth speaker. A refundable deposit applies for karaoke."
   },
   {
-    icon: Layers,
-    title: "Panoramic Open Terrace",
-    description: "An expansive rooftop space with unobstructed beach views, ideal for sunset gatherings or starlit dinners."
+    icon: Waves,
+    title: "Sea-View Balcony",
+    description: "Sit back on the upstairs balcony with the palms and the sea in front of you. Open to every guest."
   },
   {
     icon: Flame,
-    title: "BBQ & Free Breakfast",
-    description: "Equipped barbecue setups for live grilling, plus a fresh, delicious breakfast spread for staying guests the next morning."
+    title: "Kitchen & BBQ",
+    description: "Cook in the fully equipped kitchen at no extra cost, or use the barbecue. Charcoal may cost extra."
+  },
+  {
+    icon: Utensils,
+    title: "Home-Cooked Food",
+    description: "Breakfast and Kerala meals can be ordered a day ahead. Food is paid for separately and is not part of the stay price."
   },
   {
     icon: MapPin,
-    title: "Direct Beach Access",
-    description: "Step off the villa grounds and straight onto the sand. Perfect for beachside ceremonies and sunset photography."
+    title: "Steps From the Beach",
+    description: "Munakkal Beach is only 20 to 30 metres away. There is no lifeguard or pool, so please keep an eye on children."
+  },
+  {
+    icon: Car,
+    title: "Private Parking",
+    description: "Space for four to five cars outside the villa. Minibuses and tempo travellers fit too."
+  },
+  {
+    icon: Wifi,
+    title: "Wi-Fi & Power Backup",
+    description: "Wi-Fi on both floors, with an inverter and generator for power cuts."
   }
 ];
-
-// Variants removed
 
 export default function AmenitiesGrid() {
   return (
@@ -57,13 +70,13 @@ export default function AmenitiesGrid() {
             {/* Title with inline minimal icon */}
             <div className="flex items-center gap-2.5 text-ocean-900">
               <IconComponent className="w-4.5 h-4.5 text-gold-500 shrink-0" />
-              <h4 className="text-lg font-serif font-light tracking-wide">
+              <h3 className="text-lg font-serif font-semibold tracking-wide">
                 {item.title}
-              </h4>
+              </h3>
             </div>
 
             {/* Description */}
-            <p className="text-sm text-ocean-600 font-light leading-relaxed pl-7">
+            <p className="text-base text-ocean-800 font-medium leading-relaxed pl-7">
               {item.description}
             </p>
           </div>

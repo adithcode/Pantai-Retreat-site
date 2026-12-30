@@ -3,42 +3,45 @@
 import React, { useState } from "react";
 import { X } from "lucide-react";
 
-interface ImageItem {
-  src: string;
-  title: string;
-}
-
-const images: ImageItem[] = [
-  { src: "/exterior%201.jpg", title: "Front Garden & Villa Exterior" },
-  { src: "/sea%20landscape%203.jpg", title: "Beachfront Backyard View" },
-  { src: "/hall%201.jpg", title: "Spacious Living Hall" },
-  { src: "/suite%20bedroom.jpg", title: "Main Bedroom Suite" },
-  { src: "/dinning.jpg", title: "Dining Area & Kitchen" },
-  { src: "/garden%20table.jpg", title: "Outdoor Seating Lawn" }
+const images = [
+  { name: "exterior", title: "The Villa" },
+  { name: "balcony", title: "Sea View from the Balcony" },
+  { name: "beach", title: "Munakkal Beach" },
+  { name: "suite-ground", title: "Ground-Floor Suite" },
+  { name: "suite-upstairs", title: "Upstairs Suite" },
+  { name: "bedroom-1", title: "Bedroom One" },
+  { name: "bedroom-2", title: "Bedroom Two" },
+  { name: "event-hall", title: "Upstairs Event Hall" },
+  { name: "living-hall", title: "Downstairs Hall" },
+  { name: "kitchen", title: "Kitchen" },
+  { name: "sit-out", title: "Sit-Out" },
+  { name: "bathroom", title: "Attached Bathroom" },
 ];
 
 export default function PropertyGallery() {
-  const [selectedImg, setSelectedImg] = useState<string | null>(null);
+  const [selectedImg, setSelectedImg] = useState<(typeof images)[number] | null>(null);
 
   return (
     <div className="max-w-6xl mx-auto px-4">
       {/* Simple, Unbreakable Image Grid (Editorial Portfolio style) */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-8">
         {images.map((img, i) => (
           <div key={i} className="flex flex-col gap-2">
             <button
-              onClick={() => setSelectedImg(img.src)}
+              onClick={() => setSelectedImg(img)}
               className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-sand-100 border border-sand-200 cursor-pointer focus:outline-none focus:ring-1 focus:ring-gold-400 group"
               title={`View ${img.title}`}
             >
               <img
-                src={img.src}
+                src={`/photos/${img.name}-640.webp`}
+                srcSet={`/photos/${img.name}-640.webp 640w, /photos/${img.name}-1600.webp 1600w`}
+                sizes="(min-width: 1024px) 360px, 50vw"
                 alt={img.title}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-103"
                 loading="lazy"
               />
             </button>
-            <span className="font-serif text-sm text-ocean-900 font-light tracking-wide pl-1">
+            <span className="font-serif text-base text-ocean-900 font-semibold tracking-wide pl-1">
               {img.title}
             </span>
           </div>
@@ -66,13 +69,13 @@ export default function PropertyGallery() {
             onClick={(e) => e.stopPropagation()}
           >
             <img
-              src={selectedImg}
-              alt="Zoomed View"
+              src={`/photos/${selectedImg.name}-1600.webp`}
+              alt={selectedImg.title}
               className="rounded-2xl max-h-[80vh] max-w-full object-contain border border-sand-200 shadow-luxury-lg bg-white"
             />
           </div>
           
-          <p className="mt-4 text-xs font-semibold tracking-widest text-ocean-500 uppercase">
+          <p className="mt-4 text-sm font-bold tracking-wider text-ocean-800 uppercase">
             Click anywhere to close
           </p>
         </div>

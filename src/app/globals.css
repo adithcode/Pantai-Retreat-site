@@ -1,9 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
 
-@theme {
-  --font-serif: "Cormorant Garamond", serif;
-  --font-sans: "Outfit", sans-serif;
+@theme inline {
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-outfit), system-ui, sans-serif;
   
   --color-sand-50: #fdfcfb;
   --color-sand-100: #f7f4f0;
@@ -26,7 +25,7 @@
   --color-gold-300: #dfc599;
   --color-gold-400: #cca66a;
   --color-gold-500: #b38b47;
-  --color-gold-600: #997133;
+  --color-gold-600: #855f24;
 }
 
 @variant dark (&:where(.dark, .dark *));
@@ -42,10 +41,12 @@ body {
   font-family: var(--font-sans);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  font-variant-numeric: lining-nums;
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-serif);
+  font-weight: 600;
 }
 
 /* Glassmorphism utilities */
