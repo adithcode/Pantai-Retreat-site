@@ -2,7 +2,7 @@
 export const villa = {
   name: "Pantai Retreat Villa",
   // Name of the person or business registered with Razorpay. Shown on the contact and terms pages when filled in.
-  operator: "",
+  operator: "Adith Prakash",
   address: "Pantai Retreat Villa, Munakkal Beach Road, Azhikode, Thrissur District, Kerala, India",
   phone: { label: "+91 88912 23900", href: "tel:+918891223900" },
   whatsapp: "916282416384",
