@@ -70,13 +70,13 @@ export default function AmenitiesGrid() {
             {/* Title with inline minimal icon */}
             <div className="flex items-center gap-2.5 text-ocean-900">
               <IconComponent className="w-4.5 h-4.5 text-gold-500 shrink-0" />
-              <h3 className="text-lg font-serif font-light tracking-wide">
+              <h3 className="text-lg font-serif font-semibold tracking-wide">
                 {item.title}
               </h3>
             </div>
 
             {/* Description */}
-            <p className="text-sm text-ocean-600 font-light leading-relaxed pl-7">
+            <p className="text-base text-ocean-800 font-medium leading-relaxed pl-7">
               {item.description}
             </p>
           </div>

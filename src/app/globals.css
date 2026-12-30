@@ -25,7 +25,7 @@
   --color-gold-300: #dfc599;
   --color-gold-400: #cca66a;
   --color-gold-500: #b38b47;
-  --color-gold-600: #997133;
+  --color-gold-600: #855f24;
 }
 
 @variant dark (&:where(.dark, .dark *));
@@ -46,6 +46,7 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-serif);
+  font-weight: 600;
 }
 
 /* Glassmorphism utilities */

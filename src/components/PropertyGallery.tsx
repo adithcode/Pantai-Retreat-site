@@ -41,7 +41,7 @@ export default function PropertyGallery() {
                 loading="lazy"
               />
             </button>
-            <span className="font-serif text-sm text-ocean-900 font-light tracking-wide pl-1">
+            <span className="font-serif text-base text-ocean-900 font-semibold tracking-wide pl-1">
               {img.title}
             </span>
           </div>
@@ -75,7 +75,7 @@ export default function PropertyGallery() {
             />
           </div>
           
-          <p className="mt-4 text-xs font-semibold tracking-widest text-ocean-600 uppercase">
+          <p className="mt-4 text-sm font-bold tracking-wider text-ocean-800 uppercase">
             Click anywhere to close
           </p>
         </div>

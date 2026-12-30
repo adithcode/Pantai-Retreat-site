@@ -37,40 +37,40 @@ export default function Home() {
 
             {/* Intro Text Section */}
             <div className="text-center max-w-2xl mx-auto flex flex-col gap-3.5 mt-2">
-              <span className="text-xs font-semibold tracking-widest text-gold-600 uppercase">
+              <span className="text-sm font-bold tracking-wider text-gold-600 uppercase">
                 Private Beach Villa for Stays & Celebrations
               </span>
-              <h1 className="text-4xl md:text-5xl font-light text-ocean-900 font-serif tracking-wide leading-tight">
+              <h1 className="text-4xl md:text-5xl font-semibold text-ocean-900 font-serif tracking-wide leading-tight">
                 Pantai Retreat Villa
               </h1>
-              <p className="text-sm sm:text-base text-ocean-600 font-light max-w-xl mx-auto leading-relaxed">
+              <p className="text-base sm:text-base text-ocean-800 font-medium max-w-xl mx-auto leading-relaxed">
                 A private four-bedroom villa next to Munakkal Beach in Azhikode, Kerala. The whole house is yours, for family holidays, birthdays, pre-wedding functions and get-togethers by the sea.
               </p>
               
               {/* Minimalist Property Details (Editorial style) */}
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6 py-5 border-y border-sand-300">
                 <div className="flex flex-col gap-1">
-                  <span className="text-xs uppercase tracking-wider text-ocean-600 font-semibold">Bedrooms</span>
-                  <span className="text-lg text-ocean-900 font-serif">4, All A/C</span>
+                  <span className="text-sm uppercase tracking-wider text-ocean-800 font-bold">Bedrooms</span>
+                  <span className="text-lg text-ocean-900 font-serif font-semibold">4, All A/C</span>
                 </div>
                 <div className="flex flex-col gap-1 border-l border-sand-300 pl-2 md:pl-0">
-                  <span className="text-xs uppercase tracking-wider text-ocean-600 font-semibold">Guests</span>
-                  <span className="text-lg text-ocean-900 font-serif">Up to 16</span>
+                  <span className="text-sm uppercase tracking-wider text-ocean-800 font-bold">Guests</span>
+                  <span className="text-lg text-ocean-900 font-serif font-semibold">Up to 16</span>
                 </div>
                 <div className="flex flex-col gap-1 border-t md:border-t-0 border-sand-300 pt-4 md:pt-0 md:border-l md:pl-2">
-                  <span className="text-xs uppercase tracking-wider text-ocean-600 font-semibold">Per Night</span>
-                  <span className="text-lg text-ocean-900 font-serif">From ₹7,000</span>
+                  <span className="text-sm uppercase tracking-wider text-ocean-800 font-bold">Per Night</span>
+                  <span className="text-lg text-ocean-900 font-serif font-semibold">From ₹7,000</span>
                 </div>
                 <div className="flex flex-col gap-1 border-t md:border-t-0 border-sand-300 pt-4 md:pt-0 md:border-l md:pl-2">
-                  <span className="text-xs uppercase tracking-wider text-ocean-600 font-semibold">Beach</span>
-                  <span className="text-lg text-ocean-900 font-serif">20–30 Metres Away</span>
+                  <span className="text-sm uppercase tracking-wider text-ocean-800 font-bold">Beach</span>
+                  <span className="text-lg text-ocean-900 font-serif font-semibold">20–30 Metres Away</span>
                 </div>
               </div>
 
               <div className="flex flex-col sm:flex-row justify-center gap-3 mt-6">
                 <a
                   href={villa.phone.href}
-                  className="bg-white border border-sand-300 hover:bg-sand-50 text-ocean-900 text-xs font-semibold tracking-widest uppercase px-6 py-3.5 rounded-lg transition-colors flex items-center justify-center gap-2"
+                  className="bg-white border border-sand-300 hover:bg-sand-50 text-ocean-900 text-xs font-bold tracking-wider uppercase px-6 py-3.5 rounded-lg transition-colors flex items-center justify-center gap-2"
                 >
                   <Phone className="w-4 h-4" />
                   Call Us
@@ -79,7 +79,7 @@ export default function Home() {
                   href={whatsappLink()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-semibold tracking-widest uppercase px-6 py-3.5 rounded-lg transition-colors flex items-center justify-center gap-2 shadow-sm"
+                  className="bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-bold tracking-wider uppercase px-6 py-3.5 rounded-lg transition-colors flex items-center justify-center gap-2 shadow-sm"
                 >
                   <WhatsAppIcon />
                   Book via WhatsApp
@@ -94,12 +94,12 @@ export default function Home() {
         <section id="estate" className="py-16 bg-sand-50 transition-colors">
           <div className="max-w-6xl mx-auto px-4 flex flex-col gap-8">
             <div className="text-center max-w-xl mx-auto">
-              <span className="text-xs font-semibold tracking-widest text-gold-600 uppercase">The House</span>
-              <h2 className="text-3xl md:text-4xl font-light text-ocean-900 mt-1 font-serif">
+              <span className="text-sm font-bold tracking-wider text-gold-600 uppercase">The House</span>
+              <h2 className="text-3xl md:text-4xl font-semibold text-ocean-900 mt-1 font-serif">
                 Our Humble Beach House
               </h2>
               <div className="w-12 h-[1px] bg-gold-400 mx-auto my-3" />
-              <p className="text-sm text-ocean-600 font-light leading-relaxed">
+              <p className="text-base text-ocean-800 font-medium leading-relaxed">
                 Bright rooms, plenty of space to sit together, and a balcony that looks out to the sea.
               </p>
             </div>
@@ -113,12 +113,12 @@ export default function Home() {
         <section id="amenities" className="py-16 bg-white border-y border-sand-200 transition-colors">
           <div className="max-w-6xl mx-auto px-4 flex flex-col gap-10">
             <div className="text-center max-w-xl mx-auto">
-              <span className="text-xs font-semibold tracking-widest text-gold-600 uppercase">At the Villa</span>
-              <h2 className="text-3xl md:text-4xl font-light text-ocean-900 mt-1 font-serif">
+              <span className="text-sm font-bold tracking-wider text-gold-600 uppercase">At the Villa</span>
+              <h2 className="text-3xl md:text-4xl font-semibold text-ocean-900 mt-1 font-serif">
                 Simple & Peaceful Living
               </h2>
               <div className="w-12 h-[1px] bg-gold-400 mx-auto my-3" />
-              <p className="text-sm text-ocean-600 font-light leading-relaxed">
+              <p className="text-base text-ocean-800 font-medium leading-relaxed">
                 Our caretaker lives nearby and is there when you need something.
               </p>
             </div>
@@ -132,54 +132,54 @@ export default function Home() {
         <section id="occasions" className="py-16 bg-sand-50 border-b border-sand-200">
           <div className="max-w-6xl mx-auto px-4 flex flex-col gap-10">
             <div className="text-center max-w-xl mx-auto">
-              <span className="text-xs font-semibold tracking-widest text-gold-600 uppercase">Celebrations</span>
-              <h2 className="text-3xl md:text-4xl font-light text-ocean-900 mt-1 font-serif">
+              <span className="text-sm font-bold tracking-wider text-gold-600 uppercase">Celebrations</span>
+              <h2 className="text-3xl md:text-4xl font-semibold text-ocean-900 mt-1 font-serif">
                 Perfect For Every Occasion
               </h2>
               <div className="w-12 h-[1px] bg-gold-400 mx-auto my-3" />
-              <p className="text-sm text-ocean-600 font-light leading-relaxed">
+              <p className="text-base text-ocean-800 font-medium leading-relaxed">
                 Tell us your plan and guest count, and we will confirm the details.
               </p>
             </div>
 
             <div className="max-w-4xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 pt-2">
               <div className="flex gap-4 items-start border-b border-sand-300 pb-4">
-                <span className="font-serif text-lg text-gold-500">01</span>
+                <span className="font-serif font-semibold text-lg text-gold-500">01</span>
                 <div>
-                  <h3 className="text-lg font-serif text-ocean-900 font-medium">Pre-Wedding Events</h3>
-                  <p className="text-sm text-ocean-600 font-light mt-1">Haldi, Mehendi or a small engagement, for up to 30 people in the hall.</p>
+                  <h3 className="text-lg font-serif text-ocean-900 font-semibold">Pre-Wedding Events</h3>
+                  <p className="text-base text-ocean-800 font-medium mt-1">Haldi, Mehendi or a small engagement, for up to 30 people in the hall.</p>
                 </div>
               </div>
 
               <div className="flex gap-4 items-start border-b border-sand-300 pb-4">
-                <span className="font-serif text-lg text-gold-500">02</span>
+                <span className="font-serif font-semibold text-lg text-gold-500">02</span>
                 <div>
-                  <h3 className="text-lg font-serif text-ocean-900 font-medium">Professional Photoshoots</h3>
-                  <p className="text-sm text-ocean-600 font-light mt-1">Pre-wedding, portrait and product shoots at the villa, with the beach next door.</p>
+                  <h3 className="text-lg font-serif text-ocean-900 font-semibold">Professional Photoshoots</h3>
+                  <p className="text-base text-ocean-800 font-medium mt-1">Pre-wedding, portrait and product shoots at the villa, with the beach next door.</p>
                 </div>
               </div>
 
               <div className="flex gap-4 items-start border-b border-sand-300 pb-4">
-                <span className="font-serif text-lg text-gold-500">03</span>
+                <span className="font-serif font-semibold text-lg text-gold-500">03</span>
                 <div>
-                  <h3 className="text-lg font-serif text-ocean-900 font-medium">Milestones & Birthdays</h3>
-                  <p className="text-sm text-ocean-600 font-light mt-1">Birthdays, anniversaries and family achievements. Decorations are welcome.</p>
+                  <h3 className="text-lg font-serif text-ocean-900 font-semibold">Milestones & Birthdays</h3>
+                  <p className="text-base text-ocean-800 font-medium mt-1">Birthdays, anniversaries and family achievements. Decorations are welcome.</p>
                 </div>
               </div>
 
               <div className="flex gap-4 items-start border-b border-sand-300 pb-4">
-                <span className="font-serif text-lg text-gold-500">04</span>
+                <span className="font-serif font-semibold text-lg text-gold-500">04</span>
                 <div>
-                  <h3 className="text-lg font-serif text-ocean-900 font-medium">Family Gatherings & Reunions</h3>
-                  <p className="text-sm text-ocean-600 font-light mt-1">Cook a barbecue, sing karaoke and walk on the beach together.</p>
+                  <h3 className="text-lg font-serif text-ocean-900 font-semibold">Family Gatherings & Reunions</h3>
+                  <p className="text-base text-ocean-800 font-medium mt-1">Cook a barbecue, sing karaoke and walk on the beach together.</p>
                 </div>
               </div>
 
               <div className="flex gap-4 items-start border-b border-sand-300 pb-4 md:border-none md:pb-0">
-                <span className="font-serif text-lg text-gold-500">05</span>
+                <span className="font-serif font-semibold text-lg text-gold-500">05</span>
                 <div>
-                  <h3 className="text-lg font-serif text-ocean-900 font-medium">Corporate Socials & Private Functions</h3>
-                  <p className="text-sm text-ocean-600 font-light mt-1">Team outings, small meetings and private parties.</p>
+                  <h3 className="text-lg font-serif text-ocean-900 font-semibold">Corporate Socials & Private Functions</h3>
+                  <p className="text-base text-ocean-800 font-medium mt-1">Team outings, small meetings and private parties.</p>
                 </div>
               </div>
             </div>
@@ -189,13 +189,13 @@ export default function Home() {
         {/* Prices */}
         <section id="pricing" className="py-16 bg-white border-b border-sand-200">
           <div className="max-w-3xl mx-auto px-4 text-center">
-            <span className="text-xs font-semibold tracking-widest text-gold-600 uppercase">Pricing</span>
-            <h2 className="text-3xl md:text-4xl font-light text-ocean-900 mt-1 font-serif">₹7,000 a Night for Up to 6 Guests</h2>
+            <span className="text-sm font-bold tracking-wider text-gold-600 uppercase">Pricing</span>
+            <h2 className="text-3xl md:text-4xl font-semibold text-ocean-900 mt-1 font-serif">₹7,000 a Night for Up to 6 Guests</h2>
             <div className="w-12 h-[1px] bg-gold-400 mx-auto my-3" />
-            <p className="text-base text-ocean-600 font-light leading-relaxed">
+            <p className="text-base text-ocean-800 font-medium leading-relaxed">
               Extra guests are ₹1,000 a night. Extra children aged 6 to 12 are ₹500, and under 6 stay free. Festival dates may differ. A 30% advance confirms your booking.
             </p>
-            <Link href="/pricing" className="inline-block mt-5 text-xs font-semibold tracking-widest uppercase text-ocean-900 border-b border-gold-500 pb-1 hover:text-gold-600 transition-colors">
+            <Link href="/pricing" className="inline-block mt-5 text-sm font-bold tracking-wider uppercase text-ocean-900 border-b border-gold-500 pb-1 hover:text-gold-600 transition-colors">
               See full pricing
             </Link>
           </div>

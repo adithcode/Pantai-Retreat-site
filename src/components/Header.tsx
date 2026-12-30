@@ -45,7 +45,7 @@ export default function Header() {
               alt="THC Group Logo"
               className="h-8 w-auto object-contain"
             />
-            <span className="hidden sm:inline-block font-serif text-xs md:text-sm tracking-[0.2em] font-light text-ocean-900 transition-colors border-l border-sand-300 pl-3">
+            <span className="hidden sm:inline-block font-serif text-xs md:text-sm tracking-[0.2em] font-semibold text-ocean-900 transition-colors border-l border-sand-300 pl-3">
               PANTAI RETREAT VILLA
             </span>
           </Link>
@@ -56,7 +56,7 @@ export default function Header() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="text-xs font-semibold tracking-widest uppercase text-ocean-600 dark:text-sand-300 hover:text-gold-500 dark:hover:text-gold-400 transition-colors"
+                className="text-sm font-bold tracking-wider uppercase text-ocean-800 dark:text-sand-300 hover:text-gold-500 dark:hover:text-gold-400 transition-colors"
               >
                 {link.name}
               </Link>
@@ -65,7 +65,7 @@ export default function Header() {
               href={whatsAppUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-[#25D366] hover:bg-[#20ba59] text-white text-[10px] md:text-xs font-semibold tracking-widest uppercase px-4 py-2 rounded-lg transition-colors flex items-center gap-1.5 shadow-sm"
+              className="bg-[#25D366] hover:bg-[#20ba59] text-white text-[10px] md:text-xs font-bold tracking-wider uppercase px-4 py-2 rounded-lg transition-colors flex items-center gap-1.5 shadow-sm"
             >
               <WhatsAppIcon className="w-3.5 h-3.5" />
               Book Now
@@ -99,7 +99,7 @@ export default function Header() {
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="text-sm font-medium tracking-wider text-ocean-800 dark:text-sand-200 hover:text-gold-500 py-1 transition-colors"
+                  className="text-base font-medium tracking-wider text-ocean-800 dark:text-sand-200 hover:text-gold-500 py-1 transition-colors"
                 >
                   {link.name}
                 </Link>
