@@ -8,7 +8,7 @@ export const villa = {
   whatsapp: "916282416384",
   email: "thckdr@gmail.com",
   maps: "https://maps.app.goo.gl/tjGP9HwYXKMjj5xc6",
-  updated: "30 December 2026",
+  updated: "31 December 2026",
 };
 
 export const whatsappLink = (text = "Hello Pantai Retreat Villa, I would like to check availability for a stay.") =>

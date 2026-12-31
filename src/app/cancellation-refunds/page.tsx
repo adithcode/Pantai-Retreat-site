@@ -23,7 +23,7 @@ export default function Refunds() {
       <h2>How to cancel</h2>
       <p>Call <a className="underline" href={villa.phone.href}>{villa.phone.label}</a>, message us on WhatsApp or email <a className="underline break-all" href={`mailto:${villa.email}`}>{villa.email}</a> with your name and booking dates. The day we receive your message counts as the cancellation date.</p>
       <h2>How refunds are paid</h2>
-      <p>We start your refund within 3 working days of confirming the cancellation, to the same account or payment method you used. After that, your bank usually takes 5 to 7 working days to show it.</p>
+      <p>We start your refund within 3 working days of confirming the cancellation, to the same account or payment method you used. After that, it usually takes 8 to 12 working days to reach your account.</p>
       <h2>Security deposit</h2>
       <p>The deposit collected at check-in is separate from your booking payment. It is returned within 24 hours after the check-out inspection, less any deductions explained in our terms.</p>
     </InfoPage>
